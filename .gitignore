@@ -1,0 +1,30 @@
+# Database config (sensitive)
+conn.php
+admin/conn.php
+
+# Environment files
+.env
+*.env
+
+# IDE / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.tmp
+*.cache
+sessions/
+tmp/
+
+# Backup files
+*.bak
+*.old
+*.sql
+*.sql.gz
+
+# Upload folders (if any)
+uploads/
+images/temp/
